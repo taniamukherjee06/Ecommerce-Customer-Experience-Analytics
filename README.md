@@ -73,3 +73,7 @@ This project demonstrates how Power BI can be used to transform e-commerce data 
 ---
 
 **Tools:** Power BI | Power Query | DAX | Data Modeling
+
+## Dashboard Preview
+
+![E-Commerce Dashboard](dashboard.png)
