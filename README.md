@@ -77,3 +77,12 @@ This project demonstrates how Power BI can be used to transform e-commerce data 
 ## Dashboard Preview
 
 ![E-Commerce Dashboard](dashboard.png)
+
+
+## Download Power BI Dashboard
+
+You can download the interactive Power BI dashboard (`.pbix`) using the link below:
+
+[Download E-Commerce Customer Experience Analytics Dashboard](https://drive.google.com/file/d/16tubtGbKEyyN-5RJiOyDDr1swO3eWPQQ/view?usp=sharing)
+
+**Note:** The file is hosted on Google Drive.
