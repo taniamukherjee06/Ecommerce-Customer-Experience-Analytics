@@ -15,3 +15,18 @@ The objective is to transform raw e-commerce data into meaningful business insig
 - Customer satisfaction by delivery status
 - Delivery performance and late delivery analysis
 - State-wise late delivery comparison
+
+## Business Problem
+
+E-commerce businesses generate large amounts of data through customer orders, payments, product reviews, and deliveries. However, understanding this data is essential for improving business performance and customer satisfaction.
+
+This project aims to answer the following business questions:
+
+1. How are order volumes changing over time?
+2. How much revenue is generated from successfully delivered orders?
+3. What is the average order value?
+4. How satisfied are customers with their shopping experience?
+5. How does delivery performance affect customer reviews?
+6. Which states experience higher late delivery rates?
+
+The analysis helps identify business trends, understand customer experience, and highlight areas where delivery operations could be improved.
